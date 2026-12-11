@@ -1,0 +1,110 @@
+{
+  "pipeline": "covid_bigquery_top_paises_e_serie_pais",
+  "executado_em_utc": "2026-11-26T12:00:56+00:00",
+  "autenticacao": "Login de usuário (pydata-google-auth, token em cache)",
+  "parametros": {
+    "project_id": "curso-ebac-480115",
+    "bq_location": "US",
+    "source_table": "bigquery-public-data.covid19_jhu_csse.summary",
+    "top_n": 20,
+    "country": "Brazil",
+    "max_bytes_billed": 2147483648,
+    "output_dir": "output"
+  },
+  "versoes": {
+    "python": "3.14.0",
+    "pandas": "3.1.1",
+    "pyarrow": "26.0.1",
+    "google-cloud-bigquery": "3.47.0"
+  },
+  "jobs_bigquery": [
+    {
+      "descricao": "top20_paises",
+      "job_id": "6508792b-f104-4766-9214-5ac50ade275f",
+      "parametros": {
+        "top_n": 20
+      },
+      "bytes_processados": 0,
+      "cache_hit": true,
+      "linhas_retornadas": 20,
+      "duracao_segundos": 1.36
+    },
+    {
+      "descricao": "query3_serie_brazil",
+      "job_id": "197e3f74-1ff8-423a-8d10-952e91c6c09e",
+      "parametros": {
+        "country": "Brazil"
+      },
+      "bytes_processados": 0,
+      "cache_hit": true,
+      "linhas_retornadas": 1109,
+      "duracao_segundos": 1.32
+    }
+  ],
+  "limpeza": [
+    {
+      "base": "covid_brazil_serie_temporal_diaria",
+      "regra": "remover datas sem medição (casos e óbitos nulos)",
+      "linhas_afetadas": 1,
+      "detalhe": "2020-01-23"
+    },
+    {
+      "base": "covid_brazil_serie_temporal_diaria",
+      "regra": "preencher novos_casos nulo com a variação do acumulado",
+      "linhas_afetadas": 1,
+      "detalhe": "1º dia da série: 2020-02-26"
+    },
+    {
+      "base": "covid_brazil_serie_temporal_diaria",
+      "regra": "preencher novos_obitos nulo com a variação do acumulado",
+      "linhas_afetadas": 1,
+      "detalhe": "1º dia da série: 2020-02-26"
+    }
+  ],
+  "validacoes": {
+    "resumo": {
+      "OK": 28,
+      "ALERTA": 2,
+      "FALHA": 0
+    },
+    "relatorio": "output/validacao/relatorio_validacoes.csv"
+  },
+  "arquivos": [
+    {
+      "base": "covid_top20_paises_casos_confirmados",
+      "formato": "csv",
+      "arquivo": "output/csv/covid_top20_paises_casos_confirmados.csv",
+      "linhas": 20,
+      "colunas": 6,
+      "tamanho_kb": 0.9,
+      "releitura": "OK"
+    },
+    {
+      "base": "covid_top20_paises_casos_confirmados",
+      "formato": "parquet",
+      "arquivo": "output/parquet/covid_top20_paises_casos_confirmados.parquet",
+      "linhas": 20,
+      "colunas": 6,
+      "tamanho_kb": 4.8,
+      "releitura": "OK"
+    },
+    {
+      "base": "covid_brazil_serie_temporal_diaria",
+      "formato": "csv",
+      "arquivo": "output/csv/covid_brazil_serie_temporal_diaria.csv",
+      "linhas": 1108,
+      "colunas": 8,
+      "tamanho_kb": 62.8,
+      "releitura": "OK"
+    },
+    {
+      "base": "covid_brazil_serie_temporal_diaria",
+      "formato": "parquet",
+      "arquivo": "output/parquet/covid_brazil_serie_temporal_diaria.parquet",
+      "linhas": 1108,
+      "colunas": 8,
+      "tamanho_kb": 43.8,
+      "releitura": "OK"
+    }
+  ]
+}

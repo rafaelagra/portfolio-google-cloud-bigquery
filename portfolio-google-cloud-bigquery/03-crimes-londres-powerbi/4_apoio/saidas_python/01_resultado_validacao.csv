@@ -1,0 +1,27 @@
+﻿verificacao;resultado;esperado;status
+tipo da coluna lsoa_code;STRING;STRING;OK
+tipo da coluna borough;STRING;STRING;OK
+tipo da coluna major_category;STRING;STRING;OK
+tipo da coluna minor_category;STRING;STRING;OK
+tipo da coluna value;INTEGER;INTEGER;OK
+tipo da coluna year;INTEGER;INTEGER;OK
+tipo da coluna month;INTEGER;INTEGER;OK
+tipo da coluna data_referencia;DATE;DATE;OK
+linhas na tabela principal;13,490,604;> 13 milhões;OK
+período coberto;2008-01-01 a 2016-12-01;2008-01-01 a 2016-12-01;OK
+boroughs distintos;33;33;OK
+categorias principais;9;9;OK
+colunas com nulos ou vazios;nenhuma;nenhuma;OK
+valores negativos;0;0;OK
+meses fora de 1-12;0;0;OK
+anos fora de 2008-2016;0;0;OK
+data_referencia inconsistente;0;0;OK
+códigos LSOA fora do padrão E0xxxxxxx;0;0;OK
+linhas com value = 0 (base densa);74.7%;esperado ser alto (não é erro);OK
+chaves duplicadas (lsoa+categoria+subcategoria+mês);0;0;OK
+LSOAs ligadas a mais de um borough;0;0;OK
+anos com 12 meses e 33 boroughs;todos;todos;OK
+total de crimes: origem = tabela principal;6,447,758;6,447,758;OK
+total de crimes: tabela principal = fato mensal;6,447,758;6,447,758;OK
+linhas: origem = tabela principal;13,490,604;13,490,604;OK
+categorias com anos sem registro;['Fraud or Forgery', 'Sexual Offences'];nenhuma (se houver, tratar na análise);ALERTA

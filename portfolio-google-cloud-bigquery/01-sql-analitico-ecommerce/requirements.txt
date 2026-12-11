@@ -1,0 +1,5 @@
+google-cloud-bigquery[pandas]>=3.25
+db-dtypes>=1.2
+pandas>=2.2
+pydata-google-auth>=1.8
+ipykernel>=6.29
