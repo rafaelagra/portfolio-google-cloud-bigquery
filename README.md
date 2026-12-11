@@ -22,8 +22,6 @@ Depois conferi se os números estavam corretos e salvei os resultados em arquivo
 
 **Principal resultado:** as vendas cresceram **44%** de 2024 para 2025.
 
-![Receita mensal](01-sql-analitico-ecommerce/imagens/q01_receita_mensal.png)
-
 ---
 
 ## 2. Pipeline de dados da COVID-19 com Python
@@ -39,8 +37,6 @@ Depois conferi se os números estavam corretos e salvei os resultados em arquivo
 
 Foram geradas duas bases: os 20 países com mais casos e a evolução diária dos casos no Brasil.
 
-![Casos no Brasil](02-pipeline-covid-bigquery/imagens/brasil_novos_casos.png)
-
 ---
 
 ## 3. Crimes em Londres: BigQuery + Python + Power BI
@@ -53,10 +49,8 @@ Foram geradas duas bases: os 20 países com mais casos e a evolução diária do
 
 **Principal resultado:** os crimes subiram **3,4%** em 2016, puxados por violência contra a pessoa. Haringey é o bairro mais crítico.
 
-![Dashboard Power BI](03-crimes-londres-powerbi/imagens/dashboard_visao_executiva.png)
-
 ---
 
 ## Contato
 
-[LinkedIn](https://www.linkedin.com/in/rafael-agra-201005355) · [GitHub](https://github.com/rafaelagra)
+[LinkedIn](https://www.linkedin.com/in/SEU-PERFIL) · [GitHub](https://github.com/rafaelagra)
