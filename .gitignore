@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Credenciais do Google Cloud
+*.json
+!**/metadados_execucao.json
+.venv/
+.ipynb_checkpoints/
