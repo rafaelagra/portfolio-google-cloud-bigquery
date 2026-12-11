@@ -1,0 +1,27 @@
+pais,canal_aquisicao,qtd_clientes_compradores,qtd_pedidos,receita_usd,receita_por_cliente_usd,pedidos_por_cliente,taxa_recompra_pct,idade_media_anos
+China,Search,4314,4824,412689.64,95.66,1.12,10.78,40.7
+United States,Search,2868,3169,268451.76,93.6,1.1,9.38,40.7
+Brazil,Search,1880,2100,180937.69,96.24,1.12,10.53,41.2
+China,Organic,925,1039,89313.98,96.56,1.12,11.78,41.5
+South Korea,Search,708,784,68000.07,96.05,1.11,9.46,41.2
+United Kingdom,Search,638,708,59991.38,94.03,1.11,10.5,40.7
+United States,Organic,597,671,58850.59,98.58,1.12,11.39,40.0
+France,Search,592,664,58249.2,98.39,1.12,11.15,40.6
+Germany,Search,491,565,48741.39,99.27,1.15,13.24,41.2
+Spain,Search,501,571,47686.39,95.18,1.14,12.38,40.7
+Brazil,Organic,389,440,37299.37,95.89,1.13,11.31,42.7
+China,Facebook,384,421,35718.56,93.02,1.1,9.38,41.2
+Japan,Search,298,340,31910.41,107.08,1.14,12.08,40.9
+China,Email,314,354,31205.72,99.38,1.13,10.51,40.6
+Australia,Search,279,308,25866.39,92.71,1.1,8.96,42.2
+China,Display,250,282,25370.45,101.48,1.13,11.6,41.8
+United States,Facebook,237,265,23411.37,98.78,1.12,11.39,41.6
+United States,Email,209,234,20042.9,95.9,1.12,10.05,40.5
+Belgium,Search,151,167,17616.32,116.66,1.11,9.93,41.9
+United States,Display,159,178,16646.27,104.69,1.12,10.69,37.7
+Brazil,Facebook,142,163,15773.31,111.08,1.15,11.97,41.6
+South Korea,Organic,148,168,14215.62,96.05,1.14,11.49,40.4
+France,Organic,132,157,12520.57,94.85,1.19,15.91,41.5
+Germany,Organic,112,132,11874.83,106.03,1.18,16.96,38.8
+United Kingdom,Organic,116,129,11850.73,102.16,1.11,10.34,39.0
+Brazil,Email,119,136,9954.15,83.65,1.14,11.76,42.4

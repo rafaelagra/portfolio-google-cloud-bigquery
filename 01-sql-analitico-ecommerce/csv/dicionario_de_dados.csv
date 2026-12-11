@@ -1,0 +1,42 @@
+arquivo,coluna,tipo,descricao
+q01_receita_mensal_tendencia.csv,mes_referencia,data (AAAA-MM-DD),Primeiro dia do mês de referência (AAAA-MM-DD)
+q01_receita_mensal_tendencia.csv,ano,inteiro,Ano de referência
+q01_receita_mensal_tendencia.csv,mes,inteiro,Mês de referência (1-12)
+q01_receita_mensal_tendencia.csv,qtd_pedidos,inteiro,Quantidade de pedidos distintos com ao menos um item válido
+q01_receita_mensal_tendencia.csv,qtd_clientes,inteiro,Quantidade de clientes distintos que compraram no mês
+q01_receita_mensal_tendencia.csv,qtd_itens,inteiro,Quantidade de itens (linhas de order_items) no recorte
+q01_receita_mensal_tendencia.csv,receita_usd,decimal,Soma de sale_price dos itens não cancelados/devolvidos (US$)
+q01_receita_mensal_tendencia.csv,ticket_medio_usd,decimal,Receita dividida pela quantidade de pedidos (US$)
+q01_receita_mensal_tendencia.csv,itens_por_pedido,decimal,Itens válidos dividido por pedidos
+q01_receita_mensal_tendencia.csv,crescimento_mom_pct,decimal,Variação % da receita contra o mês anterior (nulo no 1º mês)
+q01_receita_mensal_tendencia.csv,crescimento_yoy_pct,decimal,Variação % da receita contra o mesmo mês do ano anterior (nulo nos 12 primeiros meses)
+q02_margem_por_categoria.csv,ranking_lucro,inteiro,Posição no ranking de lucro bruto (1 = maior)
+q02_margem_por_categoria.csv,departamento,texto,Departamento do produto (Men/Women)
+q02_margem_por_categoria.csv,categoria,texto,Categoria do produto
+q02_margem_por_categoria.csv,qtd_itens_vendidos,inteiro,Itens vendidos (não cancelados/devolvidos)
+q02_margem_por_categoria.csv,qtd_pedidos,inteiro,Quantidade de pedidos distintos com ao menos um item válido
+q02_margem_por_categoria.csv,receita_usd,decimal,Soma de sale_price dos itens não cancelados/devolvidos (US$)
+q02_margem_por_categoria.csv,custo_usd,decimal,Soma do custo dos produtos vendidos (US$)
+q02_margem_por_categoria.csv,lucro_bruto_usd,decimal,Receita menos custo (US$)
+q02_margem_por_categoria.csv,margem_bruta_pct,decimal,Lucro bruto dividido pela receita (%)
+q02_margem_por_categoria.csv,preco_medio_item_usd,decimal,Receita dividida pela quantidade de itens (US$)
+q02_margem_por_categoria.csv,participacao_receita_pct,decimal,Participação na receita total do período (%)
+q03_clientes_por_pais_canal.csv,pais,texto,País do cliente (grafia padronizada em inglês)
+q03_clientes_por_pais_canal.csv,canal_aquisicao,texto,Canal pelo qual o cliente chegou (traffic_source)
+q03_clientes_por_pais_canal.csv,qtd_clientes_compradores,inteiro,Clientes com ao menos uma compra válida no período
+q03_clientes_por_pais_canal.csv,qtd_pedidos,inteiro,Quantidade de pedidos distintos com ao menos um item válido
+q03_clientes_por_pais_canal.csv,receita_usd,decimal,Soma de sale_price dos itens não cancelados/devolvidos (US$)
+q03_clientes_por_pais_canal.csv,receita_por_cliente_usd,decimal,Receita dividida pelo nº de clientes compradores (US$)
+q03_clientes_por_pais_canal.csv,pedidos_por_cliente,decimal,Pedidos divididos pelo nº de clientes compradores
+q03_clientes_por_pais_canal.csv,taxa_recompra_pct,decimal,% de clientes com mais de um pedido no período
+q03_clientes_por_pais_canal.csv,idade_media_anos,decimal,Idade média dos clientes (anos)
+q04_logistica_por_centro_distribuicao.csv,centro_distribuicao,texto,Nome do centro de distribuição de origem do produto
+q04_logistica_por_centro_distribuicao.csv,qtd_itens,inteiro,Quantidade de itens (linhas de order_items) no recorte
+q04_logistica_por_centro_distribuicao.csv,qtd_itens_despachados,inteiro,Itens com data de envio preenchida
+q04_logistica_por_centro_distribuicao.csv,qtd_itens_entregues,inteiro,Itens com data de entrega preenchida
+q04_logistica_por_centro_distribuicao.csv,tempo_medio_despacho_horas,decimal,Média de horas entre a criação do pedido e o envio
+q04_logistica_por_centro_distribuicao.csv,tempo_medio_transporte_dias,decimal,Média de dias entre o envio e a entrega
+q04_logistica_por_centro_distribuicao.csv,prazo_medio_total_dias,decimal,Média de dias entre a criação do pedido e a entrega
+q04_logistica_por_centro_distribuicao.csv,prazo_total_p90_dias,decimal,Percentil 90 do prazo pedido→entrega (dias)
+q04_logistica_por_centro_distribuicao.csv,taxa_devolucao_pct,decimal,% de itens com status Returned
+q04_logistica_por_centro_distribuicao.csv,taxa_cancelamento_pct,decimal,% de itens com status Cancelled

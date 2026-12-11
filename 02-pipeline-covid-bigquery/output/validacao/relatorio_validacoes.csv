@@ -1,0 +1,31 @@
+﻿base,grupo,validacao,status,detalhe
+covid_top20_paises_casos_confirmados,schema,colunas e ordem conforme o esperado,OK,6 colunas
+covid_top20_paises_casos_confirmados,tipos,dtype de cada coluna conforme o schema,OK,todos os tipos conferem
+covid_top20_paises_casos_confirmados,nulos,nenhum valor nulo,OK,0 nulos em 120 células
+covid_top20_paises_casos_confirmados,volume,base não vazia,OK,20 linhas
+covid_top20_paises_casos_confirmados,unicidade,sem linhas duplicadas,OK,0 duplicadas
+covid_top20_paises_casos_confirmados,volume,exatamente 20 países,OK,20 linhas
+covid_top20_paises_casos_confirmados,unicidade,país único no ranking,OK,repetidos=[]
+covid_top20_paises_casos_confirmados,domínio,casos e óbitos >= 0,OK,
+covid_top20_paises_casos_confirmados,domínio,óbitos <= casos confirmados,OK,
+covid_top20_paises_casos_confirmados,domínio,taxa de letalidade entre 0 e 100,OK,min=0.11 max=4.45
+covid_top20_paises_casos_confirmados,consistência,ranking ordenado por casos (decrescente),OK,
+covid_top20_paises_casos_confirmados,consistência,posições sequenciais 1..N,OK,
+covid_top20_paises_casos_confirmados,consistência,data de referência única,OK,data=2023-03-09
+covid_brazil_serie_temporal_diaria,schema,colunas e ordem conforme o esperado,OK,8 colunas
+covid_brazil_serie_temporal_diaria,tipos,dtype de cada coluna conforme o schema,OK,todos os tipos conferem
+covid_brazil_serie_temporal_diaria,nulos,nenhum valor nulo,OK,"0 nulos em 8,864 células"
+covid_brazil_serie_temporal_diaria,volume,base não vazia,OK,"1,108 linhas"
+covid_brazil_serie_temporal_diaria,unicidade,sem linhas duplicadas,OK,0 duplicadas
+covid_brazil_serie_temporal_diaria,consistência,somente o país 'Brazil',OK,países=['Brazil']
+covid_brazil_serie_temporal_diaria,unicidade,uma linha por data,OK,
+covid_brazil_serie_temporal_diaria,consistência,datas contínuas (sem dias faltando),OK,1108 dias de 2020-02-26 a 2023-03-09
+covid_brazil_serie_temporal_diaria,domínio,acumulados >= 0,OK,
+covid_brazil_serie_temporal_diaria,domínio,óbitos <= casos confirmados,OK,
+covid_brazil_serie_temporal_diaria,consistência,casos_confirmados acumulado não decrescente,ALERTA,4 dia(s) com revisão para baixo pela fonte (sinalizados em flag_revisao_negativa)
+covid_brazil_serie_temporal_diaria,consistência,Σ novos_casos = casos_confirmados do último dia,OK,"soma=37,076,053 | último acumulado=37,076,053"
+covid_brazil_serie_temporal_diaria,consistência,obitos acumulado não decrescente,ALERTA,3 dia(s) com revisão para baixo pela fonte (sinalizados em flag_revisao_negativa)
+covid_brazil_serie_temporal_diaria,consistência,Σ novos_obitos = obitos do último dia,OK,"soma=699,276 | último acumulado=699,276"
+cruzada,reconciliação,série do país cobre a data de referência do ranking,OK,data_referencia=2023-03-09
+cruzada,reconciliação,casos_confirmados: Top 20 = série temporal (Brazil),OK,"top=37,076,053 | série=37,076,053"
+cruzada,reconciliação,obitos: Top 20 = série temporal (Brazil),OK,"top=699,276 | série=699,276"

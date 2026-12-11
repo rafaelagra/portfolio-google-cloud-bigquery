@@ -1,0 +1,9 @@
+# Dependências do pipeline (versões usadas na execução entregue)
+google-cloud-bigquery==3.47.0
+db-dtypes==1.9.0
+pydata-google-auth==1.9.1
+pandas==3.1.1
+pyarrow==26.0.1
+# execução do notebook
+ipykernel==7.4.0
+nbconvert==7.17.2
